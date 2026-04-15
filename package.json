@@ -52,7 +52,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/axis-mcp/axis-mcp-cli"
+    "url": "https://github.com/axis-mcp/axis-mcp-cli.git"
   },
   "author": "Axis MCP"
 }
