@@ -1,0 +1,58 @@
+{
+  "version": "1",
+  "updatedAt": "2026-04-15",
+  "servers": [
+    {
+      "name": "filesystem",
+      "package": "@modelcontextprotocol/server-filesystem",
+      "source": "npm:@modelcontextprotocol/server-filesystem",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/dir"],
+      "description": "File system access -- read/write local files",
+      "tags": ["filesystem", "official"],
+      "stars": 1200
+    },
+    {
+      "name": "github",
+      "package": "@modelcontextprotocol/server-github",
+      "source": "npm:@modelcontextprotocol/server-github",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": { "GITHUB_PERSONAL_ACCESS_TOKEN": "" },
+      "description": "GitHub API -- repos, issues, PRs, code search",
+      "tags": ["github", "official"],
+      "stars": 980
+    },
+    {
+      "name": "postgres",
+      "package": "@modelcontextprotocol/server-postgres",
+      "source": "npm:@modelcontextprotocol/server-postgres",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres", "postgresql://localhost/mydb"],
+      "description": "PostgreSQL database access",
+      "tags": ["database", "official"],
+      "stars": 750
+    },
+    {
+      "name": "brave-search",
+      "package": "@modelcontextprotocol/server-brave-search",
+      "source": "npm:@modelcontextprotocol/server-brave-search",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+      "env": { "BRAVE_API_KEY": "" },
+      "description": "Brave Search API -- web and local search",
+      "tags": ["search", "official"],
+      "stars": 620
+    },
+    {
+      "name": "memory",
+      "package": "@modelcontextprotocol/server-memory",
+      "source": "npm:@modelcontextprotocol/server-memory",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory"],
+      "description": "Persistent memory using a local knowledge graph",
+      "tags": ["memory", "official"],
+      "stars": 890
+    }
+  ]
+}
