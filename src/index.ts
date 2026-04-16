@@ -12,6 +12,8 @@ import { registerExport } from './commands/export.js'
 import { registerImport } from './commands/import.js'
 import { registerInit } from './commands/init.js'
 import { registerStatus } from './commands/status.js'
+import { registerLogin, registerLogout } from './commands/login.js'
+import { registerMarketplace } from './commands/marketplace.js'
 
 const program = new Command()
 
@@ -32,6 +34,9 @@ registerExport(program)
 registerImport(program)
 registerInit(program)
 registerStatus(program)
+registerLogin(program)
+registerLogout(program)
+registerMarketplace(program)
 
 program.parseAsync(process.argv).catch(err => {
   console.error('error ' + (err instanceof Error ? err.message : String(err)))

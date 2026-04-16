@@ -18,8 +18,8 @@ export function info(msg: string): void {
   console.log(chalk.blue('info') + ' ' + msg)
 }
 
-export function dim(msg: string): void {
-  console.log(chalk.dim(msg))
+export function dim(msg: string): string {
+  return chalk.dim(msg)
 }
 
 export function bold(msg: string): string {

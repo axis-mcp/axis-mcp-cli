@@ -38,3 +38,7 @@ export function getCacheDir(): string {
 export function getMcpctlDir(): string {
   return path.join(os.homedir(), '.axis')
 }
+
+export function getAuthPath(): string {
+  return path.join(os.homedir(), '.axis', 'auth.json')
+}
